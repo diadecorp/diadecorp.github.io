@@ -1,0 +1,4 @@
+# app-ads.txt — Diade Corp
+# Autorise Google AdMob à vendre les espaces publicitaires de nos applications.
+# À compléter une fois le compte AdMob créé (identifiant éditeur "pub-..."), puis retirer le # :
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
